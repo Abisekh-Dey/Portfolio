@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+
+    <!--
+    - favicon
+  -->
+    <link
+      rel="shortcut icon"
+      href="Shortcut icon\web icon.svg"
+      type="image/x-icon"
+    />
+
+    <!--
+    - custom css link
+  -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!--
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--
+    - #MAIN
+  -->
+
+    <main>
+      <!--
+      - #SIDEBAR
+    -->
+
+      <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+          <figure class="avatar-box">
+            <img
+              src="images\avatar.png"
+              alt="Abisekh Dey"
+              width="80"
+              style="border-radius: 1rem"
+            />
+          </figure>
+
+          <div class="info-content">
+            <h1 class="name" title="Abisekh Dey">Abisekh Dey</h1>
+
+            <p class="title">Software Developer</p>
+          </div>
+
+          <button class="info_more-btn" data-sidebar-btn>
+            <span>Show Contacts</span>
+
+            <ion-icon name="chevron-down"></ion-icon>
+          </button>
+        </div>
+
+        <div class="sidebar-info_more">
+          <div class="separator"></div>
+
+          <ul class="contacts-list">
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="mail-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Email</p>
+
+                <a href="mailto:abisekhdey17@gmail.com" class="contact-link">
+                  abisekhdey17@gmail.com
+                </a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="phone-portrait-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Phone</p>
+
+                <a href="tel:+91 8617244589" class="contact-link">
+                  +91 8617244589
+                </a>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Birthday</p>
+
+                <time datetime="2000-09-06">SEPTEMBER 06, 2000</time>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="location-outline"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">Location</p>
+
+                <address>Kolkata, WB, IN</address>
+              </div>
+            </li>
+          </ul>
+
+          <div class="separator"></div>
+
+          <ul class="social-list">
+            <li class="social-item">
+              <a
+                href="https://www.facebook.com/sk.mafiz.3950"
+                class="social-link"
+              >
+                <ion-icon name="logo-facebook"></ion-icon>
+              </a>
+            </li>
+
+            <li class="social-item">
+              <a href="https://twitter.com/SkMafiz07" class="social-link">
+                <ion-icon name="logo-twitter"></ion-icon>
+              </a>
+            </li>
+
+            <li class="social-item">
+              <a
+                href="https://www.instagram.com/___phhoenix_/"
+                class="social-link"
+              >
+                <ion-icon name="logo-instagram"></ion-icon>
+              </a>
+            </li>
+
+            <li class="social-item">
+              <a
+                href="https://www.linkedin.com/in/sk-mofiz-hossain-80a47022b/"
+                class="social-link"
+              >
+                <ion-icon name="logo-linkedin"></ion-icon>
+              </a>
+            </li>
+
+            <li class="social-item">
+              <a href="https://github.com/skmafiz" class="social-link">
+                <ion-icon name="logo-github"></ion-icon>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!--
+      - #main-content
+    -->
+
+      <div class="main-content">
+        <!--
+        - #NAVBAR
+      -->
+
+        <nav class="navbar">
+          <ul class="navbar-list">
+            <li class="navbar-item">
+              <button class="navbar-link active" data-nav-link>About</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Resume</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Projects</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Reports</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Contact</button>
+            </li>
+          </ul>
+        </nav>
+
+        <!--
+        - #ABOUT
+      -->
+
+        <article class="about active" data-page="about">
+          <header>
+            <h2 class="h2 article-title">About me</h2>
+          </header>
+
+          <section class="about-text">
+            <p>
+              Greetings and welcome to my portfolio! I'm Sk Mofiz Hossain, a
+              budding Electronics and Tele-Communications Engineer fueled by an
+              unwavering passion for Electronics and Software engineering
+              fields.
+            </p>
+
+            <p>
+              I approach every challenge with a fusion of creativity and
+              tenacity, constantly seeking avenues for growth and innovation. I
+              am committed to delivering excellence and adapting to the
+              ever-evolving landscape of the industry. Beyond my professional
+              aspirations, I find solace in Electronics and Software, Cloud
+              Developer, Microcontrollers and Microprocessors. Rooted in the
+              belief that every experience is an opportunity for growth, I am
+              eager to embark on this exhilarating journey and make meaningful
+              contributions to the realm of the field.
+            </p>
+            <p>Let's connect and explore how I can add value to your team!</p>
+          </section>
+
+          <!--
+          - service
+        -->
+
+          <section class="service">
+            <h3 class="h3 service-title">What i'm doing</h3>
+
+            <ul class="service-list">
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img
+                    src="Image\backend-coding.png"
+                    alt="design icon"
+                    width="40"
+                  />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Back-end Development</h4>
+
+                  <p class="service-item-text">
+                    Passionate Back-end Developer focused on building robust,
+                    scalable server-side solutions.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img
+                    src="Image\web-development.png"
+                    alt="Web development icon"
+                    width="40"
+                  />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Web development</h4>
+
+                  <p class="service-item-text">
+                    Crafting responsive and dynamic websites for optimal user
+                    experiences.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img
+                    src="Image\software.png"
+                    alt="mobile app icon"
+                    width="40"
+                  />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">Software development</h4>
+
+                  <p class="service-item-text">
+                    Intermediate development of applications and enhancing user
+                    experiences.
+                  </p>
+                </div>
+              </li>
+
+              <li class="service-item">
+                <div class="service-icon-box">
+                  <img
+                    src="Image\internet-of-things.png"
+                    alt="camera icon"
+                    width="40"
+                  />
+                </div>
+
+                <div class="service-content-box">
+                  <h4 class="h4 service-item-title">
+                    IOT and microelectronics device
+                  </h4>
+
+                  <p class="service-item-text">
+                    Professional in electronics, developing innovative
+                    interconnected devices and systems.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <div class="overlay" data-overlay></div>
+          <button class="" data-modal-close-btn>
+            <ion-icon name=""></ion-icon>
+          </button>
+
+          <section class="skill">
+            <h3 class="h3 skills-title">My skills</h3>
+
+            <ul class="skills-list content-card">
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Programming Languages</h5>
+                  <data value="90">90%</data>
+                </div>
+
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" style="width: 90%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Web development</h5>
+                  <data value="80">80%</data>
+                </div>
+
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" style="width: 80%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Software development</h5>
+                  <data value="70">70%</data>
+                </div>
+
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" style="width: 70%"></div>
+                </div>
+              </li>
+
+              <li class="skills-item">
+                <div class="title-wrapper">
+                  <h5 class="h5">Technical</h5>
+                  <data value="80">80%</data>
+                </div>
+
+                <div class="skill-progress-bg">
+                  <div class="skill-progress-fill" style="width: 80%"></div>
+                </div>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <!--
+        - #RESUME
+      -->
+
+        <article class="resume" data-page="resume">
+          <header>
+            <h2 class="h2 article-title">Resume</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Education</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Hooghly Engineering & Technology College
+                </h4>
+
+                <span>2022 — 2025 | Pursuing</span>
+
+                <p class="timeline-text">
+                  B.Tech in Electronics and Tele-Communication Engineering.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Camellia Institute of Technology & Management
+                </h4>
+
+                <span>2019 — 2022 | Completed</span>
+
+                <p class="timeline-text">Diploma in Mechanical Engineering.</p>
+              </li>
+            </ol>
+          </section>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="briefcase-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Experience</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Front End Development Internship
+                </h4>
+
+                <span>Jun 2024 - Jul 2024 | Edunet Foundation</span>
+
+                <p class="timeline-text">
+                  Developed dynamic and user-friendly websites using modern
+                  front-end technologies.
+                  <br />
+                  Hands-on experience with HTML, CSS, JS and AngularJS to
+                  enhance website performance and user experience.
+                  <br />
+                  Collaborated with design and development teams to implement
+                  responsive and visually appealing web solutions.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Java Development Internship
+                </h4>
+
+                <span>Jul 2023 - Aug 2023 | Code Clause</span>
+
+                <p class="timeline-text">
+                  Proficient in JDBC for seamless database connectivity and
+                  management in Java applications.
+                  <br />
+                  Skilled in Java Swing for creating intuitive and responsive
+                  user interfaces.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  AWS Cloud Virtual Internship
+                </h4>
+
+                <span>Dec 2022 - Feb 2023 | Amazon Web Services</span>
+
+                <p class="timeline-text">
+                  Hands-on experience with AWS Cloud Computing services,
+                  including Amazon RDS and EC2, for scalable and efficient
+                  infrastructure deployment.
+                  <br />
+                  Proficient in leveraging Amazon Relational Database Service
+                  (RDS) for reliable and high-performance database management in
+                  the cloud.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">SR.Assistant</h4>
+
+                <span>Sep 2021 - Oct 2021 | 2Coms Consulting PVT. LTD</span>
+
+                <p class="timeline-text">
+                  I worked as a senior assistant in logistics operations with
+                  2COMS Consulting Pvt. Ltd., which was the third-party payroll
+                  for the Myntra.
+                </p>
+              </li>
+            </ol>
+
+            <a href="CV\Sk Mofiz Hossain CV.pdf" download class="form-btn">
+              <ion-icon name="download-outline"></ion-icon>
+              Download CV
+            </a>
+          </section>
+        </article>
+
+        <!--
+        - #PORTFOLIO
+      -->
+
+        <article class="projects" data-page="projects">
+          <header>
+            <h2 class="h2 article-title">Projects</h2>
+          </header>
+
+          <section class="projects">
+            <ul class="filter-list">
+              <li class="filter-item">
+                <button class="active" data-filter-btn>All</button>
+              </li>
+
+              <li class="filter-item">
+                <button data-filter-btn>Software</button>
+              </li>
+
+              <li class="filter-item">
+                <button data-filter-btn>Electronics</button>
+              </li>
+
+              <li class="filter-item">
+                <button data-filter-btn>Web development</button>
+              </li>
+            </ul>
+
+            <div class="filter-select-box">
+              <button class="filter-select" data-select>
+                <div class="select-value" data-selecct-value>
+                  Select category
+                </div>
+
+                <div class="select-icon">
+                  <ion-icon name="chevron-down"></ion-icon>
+                </div>
+              </button>
+
+              <ul class="select-list">
+                <li class="select-item">
+                  <button data-select-item>All</button>
+                </li>
+
+                <li class="select-item">
+                  <button data-select-item>Software</button>
+                </li>
+
+                <li class="select-item">
+                  <button data-select-item>Electronics</button>
+                </li>
+
+                <li class="select-item">
+                  <button data-select-item>Web development</button>
+                </li>
+              </ul>
+            </div>
+
+            <ul class="project-list">
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="web development"
+              >
+                <a href="https://skmofizportfolio.netlify.app/">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="Image\Personal Protfolio Project 1.jpg"
+                      alt="protfolio website"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Protfolio Website</h3>
+
+                  <p class="project-category">Web development</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="software"
+              >
+                <a
+                  href="https://github.com/skmafiz/CodeClause-Library-Book-issue-and-return-system"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="Image\Library Book Issue And Return System Project 2.jpg"
+                      alt="library book issue and return system"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">
+                    Library Book Issue And Return System
+                  </h3>
+
+                  <p class="project-category">Software</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="electronics"
+              >
+                <a href="#">
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="Image\Coming soon project.jpg"
+                      alt="research process"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">Research Processing</h3>
+
+                  <p class="project-category">Electronics</p>
+                </a>
+              </li>
+
+              <li
+                class="project-item active"
+                data-filter-item
+                data-category="electronics"
+              >
+                <a
+                  href="Project PPT\obstacle avoiding robot without arduino ppt.pdf"
+                >
+                  <figure class="project-img">
+                    <div class="project-item-icon-box">
+                      <ion-icon name="eye-outline"></ion-icon>
+                    </div>
+
+                    <img
+                      src="Image\obstacle avoiding robot without arduino.jpg"
+                      alt="obstacle avoiding robot without arduino"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <h3 class="project-title">
+                    Obstacle Avoiding Robot Without Arduino
+                  </h3>
+
+                  <p class="project-category">Electronics</p>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <!--
+        - #Reports
+      -->
+
+        <article class="reports" data-page="reports">
+          <header>
+            <h2 class="h2 article-title">Reports</h2>
+          </header>
+
+          <section class="blog-posts">
+            <ul class="blog-posts-list">
+              <li class="blog-post-item">
+                <a href="#">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="Image\Coming soon.jpg"
+                      alt="Coming soon"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Processing</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2022-02-23">Opening Soon</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">Coming soon</h3>
+
+                    <p class="blog-text">Opening Soon.</p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="Report\Obstacle Avoiding Robot Without Arduino.pdf">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="Image\obstacle avoiding robot without arduino.jpg"
+                      alt="obstacle avoiding robot without arduino #03"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Submitted</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2024-05-29">May 29, 2024</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">
+                      Obstacle Avoiding Robot Without Arduino #03
+                    </h3>
+
+                    <p class="blog-text">
+                      This project focuses on the design and implementation of
+                      an obstacle-avoiding robot without utilizing Arduino
+                      microcontrollers.
+                    </p>
+                  </div>
+                </a>
+              </li>
+
+              <li class="blog-post-item">
+                <a href="Report\Effect Of Groundwater Contamination.pdf">
+                  <figure class="blog-banner-box">
+                    <img
+                      src="Image\Effect Groundwater.jpg"
+                      alt="Effect Groundwater #02"
+                      loading="lazy"
+                    />
+                  </figure>
+
+                  <div class="blog-content">
+                    <div class="blog-meta">
+                      <p class="blog-category">Submitted</p>
+
+                      <span class="dot"></span>
+
+                      <time datetime="2022-10-17">Oct 17, 2022</time>
+                    </div>
+
+                    <h3 class="h3 blog-item-title">Effect Groundwater #02</h3>
+
+                    <p class="blog-text">
+                      Groundwater contamination is a global problem that has a
+                      significant impact on human health and ecological
+                      services.
+                    </p>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </section>
+        </article>
+
+        <!--
+        - #CONTACT
+      -->
+
+        <article class="contact" data-page="contact">
+          <header>
+            <h2 class="h2 article-title">Contact</h2>
+          </header>
+
+          <section class="mapbox" data-mapbox>
+            <figure>
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58804.61064160935!2d88.34853327769848!3d22.902739739767572!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f893dbd4300835%3A0xeaaf1f3b1143711d!2sChinsurah%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1720449052492!5m2!1sen!2sin"
+                width="400"
+                height="300"
+                loading="lazy"
+              ></iframe>
+            </figure>
+          </section>
+
+          <section class="contact-form">
+            <h3 class="h3 form-title">Contact Form</h3>
+
+            <form
+              action="https://api.web3forms.com/submit"
+              method="POST"
+              class="form"
+              data-form
+            >
+              <div class="input-wrapper">
+                <input
+                  type="hidden"
+                  name="access_key"
+                  value="12b34e8a-7cfa-4d2d-aafc-b4b3776ec3e2"
+                />
+                <input
+                  type="text"
+                  name="fullname"
+                  class="form-input"
+                  placeholder="Full name"
+                  required
+                  data-form-input
+                />
+                <input
+                  type="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="Email address"
+                  required
+                  data-form-input
+                />
+              </div>
+
+              <textarea
+                name="message"
+                class="form-input"
+                placeholder="Your Message"
+                required
+                data-form-input
+              ></textarea>
+
+              <button class="form-btn" type="submit" disabled data-form-btn>
+                <ion-icon name="paper-plane"></ion-icon>
+                <span>Send Message</span>
+              </button>
+            </form>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <!--
+    - custom js link
+  -->
+    <script src="main.js"></script>
+
+    <!--
+    - ionicon link
+  -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
