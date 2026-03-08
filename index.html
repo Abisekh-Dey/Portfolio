@@ -505,7 +505,12 @@
               </li>
             </ol>
 
-            <a href="ABISEKH DEY - Resume (2).pdf" download class="form-btn">
+            <a
+              href="ABISEKH DEY - Resume (2).pdf"
+              download
+              class="form-btn"
+              style="margin-left: auto"
+            >
               <ion-icon name="download-outline"></ion-icon>
               Download CV
             </a>
@@ -516,213 +521,327 @@
         - #PORTFOLIO
       -->
 
-        <article class="projects" data-page="projects">
-          <header>
-            <h2 class="h2 article-title">Projects</h2>
-          </header>
+        <div class="projects-flip-container">
+          <div class="projects-flip-card">
+            <!-- FRONT SIDE -->
+            <div class="projects-front">
+              <article class="projects" data-page="projects">
+                <header>
+                  <h2 class="h2 article-title">Projects</h2>
+                </header>
 
-          <section class="projects">
-            <ul class="filter-list">
-              <li class="filter-item">
-                <button class="active" data-filter-btn>All</button>
-              </li>
+                <section class="projects">
+                  <ul class="filter-list">
+                    <li class="filter-item">
+                      <button class="active" data-filter-btn>All</button>
+                    </li>
 
-              <li class="filter-item">
-                <button data-filter-btn>Flutter</button>
-              </li>
+                    <li class="filter-item">
+                      <button data-filter-btn>Flutter</button>
+                    </li>
 
-              <li class="filter-item">
-                <button data-filter-btn>MEAN</button>
-              </li>
+                    <li class="filter-item">
+                      <button data-filter-btn>MEAN</button>
+                    </li>
 
-              <li class="filter-item">
-                <button data-filter-btn>Development</button>
-              </li>
-            </ul>
+                    <li class="filter-item">
+                      <button data-filter-btn>Development</button>
+                    </li>
+                  </ul>
 
-            <div class="filter-select-box">
-              <button class="filter-select" data-select>
-                <div class="select-value" data-selecct-value>
-                  Select category
-                </div>
+                  <div class="filter-select-box">
+                    <button class="filter-select" data-select>
+                      <div class="select-value" data-selecct-value>
+                        Select category
+                      </div>
 
-                <div class="select-icon">
-                  <ion-icon name="chevron-down"></ion-icon>
-                </div>
-              </button>
+                      <div class="select-icon">
+                        <ion-icon name="chevron-down"></ion-icon>
+                      </div>
+                    </button>
 
-              <ul class="select-list">
-                <li class="select-item">
-                  <button data-select-item>All</button>
-                </li>
+                    <ul class="select-list">
+                      <li class="select-item">
+                        <button data-select-item>All</button>
+                      </li>
 
-                <li class="select-item">
-                  <button data-select-item>Flutter</button>
-                </li>
+                      <li class="select-item">
+                        <button data-select-item>Flutter</button>
+                      </li>
 
-                <li class="select-item">
-                  <button data-select-item>MEAN</button>
-                </li>
+                      <li class="select-item">
+                        <button data-select-item>MEAN</button>
+                      </li>
 
-                <li class="select-item">
-                  <button data-select-item>Development</button>
-                </li>
-              </ul>
+                      <li class="select-item">
+                        <button data-select-item>Development</button>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <ul class="project-list">
+                    <li
+                      class="project-item active"
+                      data-filter-item
+                      data-category="development"
+                    >
+                      <a href="https://abisekh-dey-portfolio.netlify.app/">
+                        <figure class="project-img">
+                          <div class="project-item-icon-box">
+                            <ion-icon name="eye-outline"></ion-icon>
+                          </div>
+
+                          <img
+                            src="images/portfolio.png"
+                            alt="portfolio website"
+                            loading="lazy"
+                          />
+                        </figure>
+
+                        <h3 class="project-title">Portfolio Website</h3>
+
+                        <p class="project-category">Development</p>
+                      </a>
+                    </li>
+
+                    <li
+                      class="project-item active"
+                      data-filter-item
+                      data-category="mean"
+                    >
+                      <a href="https://the-fusion-lab.netlify.app/">
+                        <figure class="project-img">
+                          <div class="project-item-icon-box">
+                            <ion-icon name="eye-outline"></ion-icon>
+                          </div>
+
+                          <img
+                            src="images/fusionlab.png"
+                            alt="fusionlab"
+                            loading="lazy"
+                          />
+                        </figure>
+
+                        <h3 class="project-title">
+                          Fusion Lab - The skill learning academy
+                        </h3>
+
+                        <p class="project-category">MEAN</p>
+                      </a>
+                    </li>
+
+                    <li
+                      class="project-item active"
+                      data-filter-item
+                      data-category="mean"
+                      data-project="APL - Auction & Player Management Software"
+                    >
+                      <a href="#" id="apl-project">
+                        <figure class="project-img">
+                          <div class="project-item-icon-box">
+                            <ion-icon name="eye-outline"></ion-icon>
+                          </div>
+
+                          <img
+                            src="images/apl.png"
+                            alt="apl-auction"
+                            loading="lazy"
+                          />
+                        </figure>
+
+                        <h3 class="project-title">
+                          APL - The auction & player management software
+                        </h3>
+
+                        <p class="project-category">MEAN</p>
+                      </a>
+                    </li>
+
+                    <li
+                      class="project-item active"
+                      data-filter-item
+                      data-category="flutter"
+                    >
+                      <a
+                        href="https://play.google.com/store/apps/details?id=com.moneytribe21.android"
+                      >
+                        <figure class="project-img">
+                          <div class="project-item-icon-box">
+                            <ion-icon name="eye-outline"></ion-icon>
+                          </div>
+
+                          <img
+                            src="images/moneytribe.png"
+                            alt="moneytribe21"
+                            loading="lazy"
+                          />
+                        </figure>
+
+                        <h3 class="project-title">Moneytribe21</h3>
+
+                        <p class="project-category">Flutter</p>
+                      </a>
+                    </li>
+
+                    <li
+                      class="project-item active"
+                      data-filter-item
+                      data-category="flutter"
+                    >
+                      <a
+                        href="https://play.google.com/store/apps/details?id=com.ktech.infosha"
+                      >
+                        <figure class="project-img">
+                          <div class="project-item-icon-box">
+                            <ion-icon name="eye-outline"></ion-icon>
+                          </div>
+
+                          <img
+                            src="images/infosha.png"
+                            alt="infosha"
+                            loading="lazy"
+                          />
+                        </figure>
+
+                        <h3 class="project-title">Infosha</h3>
+
+                        <p class="project-category">Flutter</p>
+                      </a>
+                    </li>
+
+                    <li
+                      class="project-item active"
+                      data-filter-item
+                      data-category="flutter"
+                    >
+                      <a href="https://github.com/Abisekh-Dey/DocEasy">
+                        <figure class="project-img">
+                          <div class="project-item-icon-box">
+                            <ion-icon name="eye-outline"></ion-icon>
+                          </div>
+
+                          <img
+                            src="images/doceasy_icon4.jpeg"
+                            alt="doceasy"
+                            loading="lazy"
+                          />
+                        </figure>
+
+                        <h3 class="project-title">DocEasy</h3>
+
+                        <p class="project-category">Flutter</p>
+                      </a>
+                    </li>
+
+                    <li
+                      class="project-item active"
+                      data-filter-item
+                      data-category="development"
+                    >
+                      <a
+                        href="https://github.com/Abisekh-Dey/Python_Restaurant_Management_System"
+                      >
+                        <figure class="project-img">
+                          <div class="project-item-icon-box">
+                            <ion-icon name="eye-outline"></ion-icon>
+                          </div>
+
+                          <img src="images/rms.png" alt="rms" loading="lazy" />
+                        </figure>
+
+                        <h3 class="project-title">
+                          Restaurant Management System (GUI Desktop Application)
+                        </h3>
+
+                        <p class="project-category">Development</p>
+                      </a>
+                    </li>
+                  </ul>
+                </section>
+              </article>
             </div>
 
-            <ul class="project-list">
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="development"
-              >
-                <a href="https://abisekh-dey-portfolio.netlify.app/">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="images/portfolio.png"
-                      alt="portfolio website"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">Portfolio Website</h3>
-
-                  <p class="project-category">Development</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="mean"
-              >
-                <a href="https://the-fusion-lab.netlify.app/">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="images/fusionlab.png"
-                      alt="fusionlab"
-                      loading="lazy"
-                    />
-                  </figure>
-
-                  <h3 class="project-title">
-                    Fusion Lab - The skill learning academy
-                  </h3>
-
-                  <p class="project-category">MEAN</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="flutter"
-              >
-                <a
-                  href="https://play.google.com/store/apps/details?id=com.moneytribe21.android"
+            <!-- BACK SIDE -->
+            <div class="projects-back">
+              <article class="projects" data-page="projects">
+                <header>
+                  <h2 class="h2 article-title">Project Inquiry</h2>
+                </header>
+                <h4 class="h4 service-item-title">
+                  This is a paid project. Contact us to test or request
+                  development.
+                </h4>
+                <form
+                  action="https://api.web3forms.com/submit"
+                  method="POST"
+                  class="form"
+                  data-form
                 >
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="images/moneytribe.png"
-                      alt="moneytribe21"
-                      loading="lazy"
+                  <div class="input-wrapper">
+                    <input
+                      type="hidden"
+                      name="access_key"
+                      value="22503df8-0adb-4275-92ce-d655ced5822f"
                     />
-                  </figure>
-
-                  <h3 class="project-title">Moneytribe21</h3>
-
-                  <p class="project-category">Flutter</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="flutter"
-              >
-                <a
-                  href="https://play.google.com/store/apps/details?id=com.ktech.infosha"
-                >
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="images/infosha.png"
-                      alt="infosha"
-                      loading="lazy"
+                    <input
+                      type="text"
+                      name="project_inquiry"
+                      readonly
+                      class="form-input"
+                      id="projectName"
                     />
-                  </figure>
-
-                  <h3 class="project-title">Infosha</h3>
-
-                  <p class="project-category">Flutter</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="flutter"
-              >
-                <a href="https://github.com/Abisekh-Dey/DocEasy">
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img
-                      src="images/doceasy_icon4.jpeg"
-                      alt="doceasy"
-                      loading="lazy"
+                    <input
+                      type="text"
+                      name="category"
+                      readonly
+                      class="form-input"
+                      id="projectCategory"
                     />
-                  </figure>
+                    <input
+                      type="text"
+                      name="fullname"
+                      class="form-input"
+                      placeholder="Full name"
+                      required
+                      data-form-input
+                    />
+                    <input
+                      type="email"
+                      name="email"
+                      class="form-input"
+                      placeholder="Email address"
+                      required
+                      data-form-input
+                    />
+                  </div>
 
-                  <h3 class="project-title">DocEasy</h3>
-
-                  <p class="project-category">Flutter</p>
-                </a>
-              </li>
-
-              <li
-                class="project-item active"
-                data-filter-item
-                data-category="development"
-              >
-                <a
-                  href="https://github.com/Abisekh-Dey/Python_Restaurant_Management_System"
-                >
-                  <figure class="project-img">
-                    <div class="project-item-icon-box">
-                      <ion-icon name="eye-outline"></ion-icon>
-                    </div>
-
-                    <img src="images/rms.png" alt="rms" loading="lazy" />
-                  </figure>
-
-                  <h3 class="project-title">
-                    Restaurant Management System (GUI Desktop Application)
-                  </h3>
-
-                  <p class="project-category">Development</p>
-                </a>
-              </li>
-            </ul>
-          </section>
-        </article>
+                  <textarea
+                    name="message"
+                    class="form-input"
+                    placeholder="Your Message"
+                    required
+                    data-form-input
+                  ></textarea>
+                  <div class="btn-container">
+                    <button class="form-btn" type="button" id="backToProjects">
+                      <ion-icon name="arrow-back-outline"></ion-icon>
+                      <span>Back</span>
+                    </button>
+                    <button
+                      class="form-btn"
+                      type="submit"
+                      disabled
+                      data-form-btn
+                    >
+                      <ion-icon name="paper-plane"></ion-icon>
+                      <span>Send</span>
+                    </button>
+                  </div>
+                </form>
+              </article>
+            </div>
+          </div>
+        </div>
 
         <!--
         - #CONTACT
@@ -788,7 +907,13 @@
                 data-form-input
               ></textarea>
 
-              <button class="form-btn" type="submit" disabled data-form-btn>
+              <button
+                class="form-btn"
+                style="margin-left: auto"
+                type="submit"
+                disabled
+                data-form-btn
+              >
                 <ion-icon name="paper-plane"></ion-icon>
                 <span>Send Message</span>
               </button>
@@ -806,6 +931,11 @@
     <!--
     - ionicon link
   -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
     <script
       type="module"
       src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
